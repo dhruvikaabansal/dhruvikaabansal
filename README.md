@@ -1,48 +1,24 @@
-# Hi, I'm Dhruvika 👋
+## hi, i'm dhruvika
 
-**Final-year CS student at NIIT University. I build web products end to end and care about
-the parts that break: payments, concurrency, retries, tests.**
+final year cse student at NIIT University (graduating 2027). i mostly build web apps with node and react, and i do my DSA in java.
 
-- 🎓 B.Tech CSE (AI), graduating 2027
-- 🏆 Winner, Hackorate 2025 (MessMate)
-- 📖 Co-author, book chapter on lightweight security for metaverse apps (IGI Global, 2026)
-- 💼 Previously Python Developer Intern at Azrio Tech, building ERP modules that went to production
-- 🔎 Open to a **6-month SDE internship from January 2027** and full-time roles from July 2027
+looking for a 6 month sde internship starting jan 2027.
 
----
+### stuff i've built
 
-### ⭐ Featured work
+- **[ExamRoute](https://github.com/dhruvikaabansal/ExamRoute)**: students going to the same exam centre can book a seat on a shared bus. has razorpay payments, live bus tracking, and a routing part that groups students and picks the stop order. [try it here](https://exam-route.vercel.app)
+- **[MessMate](https://github.com/dhruvikaabansal/messmatefinal)**: matches people in college to eat together. won hackorate 2025 with this one. [live](https://messmatefinal.vercel.app)
+- **[Nexus](https://github.com/dhruvikaabansal/nexus)**: a bot that reviews github pull requests and comments on stuff like sql injection or missing auth checks
+- **[Smart Policing Portal](https://github.com/dhruvikaabansal/capstone)**: our capstone. crime risk scoring on chicago data and patrol route planning
+- **[MoodTunes](https://huggingface.co/spaces/shrekkyy/MoodTunes)**: upload a photo and it suggests songs that match the mood
 
-**[ExamRoute](https://github.com/dhruvikaabansal/ExamRoute)** · [live demo](https://exam-route.vercel.app)
-Bus pooling for exam candidates: booking, Razorpay payments, live tracking, and a routing
-engine that cuts travel distance by 10–18%.
-`React` `Node.js` `Express` `MongoDB` `Razorpay`
+### what i use
 
-**[MessMate](https://github.com/dhruvikaabansal/messmatefinal)** · [live demo](https://messmatefinal.vercel.app) · 🏆 Hackorate 2025
-Matches students for meals with a 7-signal ranking algorithm. Race-safe seat booking, JWT auth, 149 tests.
-`React` `Node.js` `Express` `MongoDB`
+java, javascript, python, sql, node/express, react, mongodb, mysql, redis, docker, git
 
-**[Nexus](https://github.com/dhruvikaabansal/nexus)**
-A pull-request review bot on a crash-safe Redis queue. Webhooks reply in 2 ms, no job is lost or run twice, and 157 tests run in CI.
-`FastAPI` `Redis` `Docker` `LangGraph`
+### other things
 
-**[Smart Policing Portal](https://github.com/dhruvikaabansal/capstone)**
-Crime-risk scoring over 5.7M incidents with patrol route planning (OR-Tools). A Node portal plus a Python model service, with Docker and Jenkins.
-`Node.js` `FastAPI` `XGBoost` `Docker` `Jenkins`
+- co-wrote a book chapter on lightweight security for metaverse apps (IGI Global, 2026) - [researchgate](https://www.researchgate.net/scientific-contributions/Dhruvika-Bansal-2354363085)
+- interned at azrio tech as a python developer (summer 2026)
 
-**[MoodTunes](https://huggingface.co/spaces/shrekkyy/MoodTunes)**
-Upload a photo and get songs that match its mood, using CLIP zero-shot retrieval. Live on Hugging Face.
-`PyTorch` `CLIP` `Gradio`
-
----
-
-### 🛠 Tech I use
-
-**Languages:** Java · JavaScript · Python · SQL
-**Backend:** Node.js · Express · FastAPI · REST · JWT / OAuth 2.0
-**Frontend:** React · Vite
-**Data:** MongoDB · MySQL · Redis
-**Shipping:** Docker · GitHub Actions · Jenkins · Linux
-
-### 📫 Reach me
-[LinkedIn](https://linkedin.com/in/dhruvika-bansal) · [ResearchGate](https://www.researchgate.net/scientific-contributions/Dhruvika-Bansal-2354363085)
+you can find me on [linkedin](https://linkedin.com/in/dhruvika-bansal)
